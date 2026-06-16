@@ -1,0 +1,1 @@
+print ( "My Name is Srinithya", "My age is 21" )

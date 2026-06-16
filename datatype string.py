@@ -1,0 +1,7 @@
+name = ("my name is srinithya")
+age = ('my age is -', 21)
+role = ('''my role is web developer''')
+print(name, age, role)
+print(type(name))
+print(type(age))
+print(type(role))
